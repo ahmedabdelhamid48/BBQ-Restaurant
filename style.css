@@ -1,0 +1,972 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Jost", sans-serif;
+
+}
+
+body {
+    background-color: #0B1214;
+    overflow-x: hidden;
+
+}
+
+@media (max-width: 668px) {
+    body {
+        overflow-x: hidden;
+    }
+
+}
+
+nav {
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding: 30px 60px; */
+    position: relative;
+    z-index: 1;
+    color: white;
+    text-align: center;
+}
+
+nav .container {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+
+    position: relative;
+    z-index: 1;
+}
+
+nav .container ul {
+    display: flex;
+    list-style: none;
+    color: white;
+    align-items: center;
+}
+
+nav .container ul li {
+    margin-left: 20px;
+}
+
+nav .container ul li a {
+    text-decoration: none;
+    color: white;
+    align-items: center;
+    font-size: 14px;
+    transition: .3s;
+    font-family: Mulish, sans-serif;
+}
+
+nav .container ul li a:hover {
+    color: #767574;
+
+    transition: .3s;
+}
+
+nav .container button {
+    width: 160px;
+    height: 50px;
+    background-color: white;
+    color: black;
+    font-size: 14px;
+    border: none;
+    font-family: Mulish;
+}
+
+nav .container button:hover {
+    background-color: rgb(108, 109, 107);
+    transition: .3s;
+}
+
+@media (max-width: 768px) {
+    nav .container ul {
+        display: none;
+    }
+}
+
+
+
+/* * end nav */
+
+/* * header */
+
+
+header {
+    background-image: url(image/5.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    position: relative;
+
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* الاوباستي هنا */
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    /* text-align: center; */
+}
+
+@media (max-width: 768px) {
+    .overlay {
+        padding: 20px;
+    }
+}
+
+
+.header-content {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+    color: white;
+    margin-left: 250px;
+    margin-bottom: 50px;
+}
+
+.header-content h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    font-family: Libre Baskerville;
+}
+
+.header-content p {
+    color: white;
+    font-size: 13px;
+    margin-bottom: 10px;
+    font-family: Mulish;
+}
+
+
+.header-content .btn {
+    background-color: #FB8F2C;
+    font-size: 16px;
+    color: black;
+    width: 200px;
+    height: 40px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    align-items: center;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.header-content .btn:hover {
+    background-color: white;
+    font-size: 16px;
+    color: #FB8F2C;
+    transition: .3s;
+}
+
+@media (max-width: 768px) {
+    .header-content {
+        text-align: center;
+        font-size: 30px;
+        margin-left: -20px;
+        margin-bottom: 50px;
+    }
+
+    .header-content h2 {
+        font-size: 30px;
+    }
+
+    .header-content p {
+        font-size: 16px;
+    }
+
+}
+
+
+
+
+/* *   end header */
+
+
+/* * about   */
+
+
+
+/* * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f8f8f8;
+            color: #333;
+            line-height: 1.6;
+        } */
+
+.about {
+    background-color: #0B1214;
+
+}
+
+.about .container {
+    /* max-width: 1200px; */
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.features {
+    background-image: url(image/image-2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    flex: 1;
+    width: 500px;
+    padding: 20px;
+
+}
+
+.feature {
+    flex: 1;
+    width: 300px;
+    margin: 10px;
+    padding: 20px;
+    margin: 10px;
+    padding: 20px;
+    background-color: #0E1C21;
+    color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-left: -80px;
+}
+
+.feature h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.feature h3 i {
+
+    color: hsl(29, 96%, 58%);
+}
+
+.feature p {
+    color: white;
+}
+
+.about-text {
+    /* text-align: center; */
+    margin-bottom: 40px;
+    padding: 20px;
+}
+.about-text .p1 {
+    font-size: 15px;
+    margin-bottom: 20px;
+    color: hsl(29, 96%, 58%);;
+    font-weight: bold;
+    font-family: Libre Baskerville ;
+}
+.about-text h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+    color: white;
+    font-family: Libre Baskerville;
+}
+
+.about-text p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    color: white;
+    font-size: 14px;
+    font-family: Mulish;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #FB8F2C;
+    color: black;
+    text-decoration: none;
+    border-radius: 7px;
+    /* font-weight: bold; */
+    transition: background-color 0.3s;
+    font-family: mulish;
+}
+
+.cta-button:hover {
+    background-color: white;
+    color: black;
+    transition: .3s;
+}
+
+@media (max-width: 768px) {
+    .about .container {
+        flex-direction: column;
+    }
+
+    .features {
+        flex-direction: column;
+        width: 400px;
+    }
+
+    .feature {
+        margin-bottom: 20px;
+        z-index: 1;
+        margin-left: 25px;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+}
+
+
+/* * end about */
+
+/* * location  */
+
+.location {
+    background-color: #0B1214;
+    margin-top: 50px;
+}
+
+.items {
+    background-color: #0E1C21;
+    color: white;
+    height: 200px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 2px;
+
+
+}
+
+.location .items .item {
+
+    align-items: center;
+}
+
+
+.location .items .item h4 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-family: Libre Baskerville;
+}
+
+.location .items .item p {
+    color: #FB8F2C;
+    font-size: 14px;
+    margin-bottom: 20px;
+    font-family: mulish;
+
+}
+
+.location .items .item span {
+    font-size: 13px;
+    margin-bottom: 20px;
+    font-family: mulish;
+
+}
+
+@media (max-width: 768px) {
+    .location {
+        height: 850px;
+        flex-direction: column;
+    }
+
+    .items {
+        flex-direction: column;
+        width: 400px;
+        height: 750px;
+        background-color: #0E1C21;
+        align-items: center;
+
+
+    }
+
+    .location .items .item {
+        margin-bottom: 20px;
+        z-index: 1;
+        margin-left: 25px;
+        align-items: center;
+        text-align: center;
+        padding: 10px;
+
+    }
+
+    .about-text {
+        text-align: center;
+    }
+}
+
+
+
+
+
+/* *  end location  */
+
+
+
+/*  * Selling  */
+.selling {
+    width: 100%;
+    background-color: #0B1214;
+    height: 200px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 100px;
+
+
+}
+
+
+
+.selling .container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    color: white;
+    height: 200px;
+    width: 100%;
+
+}
+
+.selling .container .selling-text h2 {
+    font-size: 33px;
+    margin-bottom: 50px;
+    font-family: Libre Baskerville;
+}
+
+.selling .container .selling-p p {
+    font-size: 14px;
+    margin-bottom: 20px;
+    font-family: mulish;
+    margin-right: 80px;
+
+}
+
+.selling .container .selling-p button {
+    background-color: #FB8F2C;
+    color: black;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 2px;
+    border: none;
+    width: 150px;
+    height: 40px;
+    border-radius: 4px;
+
+}
+
+.selling .container .selling-p button:hover {
+    background-color: white;
+    color: black;
+    transition: .3s;
+}
+
+@media (max-width: 768px) {
+    .selling {
+        height: 850px;
+        flex-direction: column;
+    }
+
+    .selling .container {
+        flex-direction: column;
+        width: 400px;
+        height: 750px;
+        background-color: #0E1C21;
+        align-items: center;
+
+
+    }
+}
+
+
+.selling-img .container {
+    width: 1200px;
+    height: 600px;
+    display: flex;
+     /* justify-content: space-between; */
+    /* margin-left: 40px; */
+
+}
+
+.selling-img .container .item {
+    width: 350px;
+    height: 350px;
+    margin-left: 10px;
+    color: white;
+   
+}
+
+.selling-img .container .item img {
+
+    border-radius: 5px;
+}
+
+
+
+.selling-img .container .item p {
+    font-size: 18px;
+    margin-top: 20px;
+    font-family: Libre Baskerville;
+
+}
+
+.selling-img .container .item span {
+    font-size: 15px;
+    margin-bottom: 20px;
+    color: #FB8F2C;
+
+}
+
+@media (max-width: 768px) {
+    .selling-img .container {
+        flex-direction: column;
+        width: 400px;
+        height: 750px;
+        align-items: center;
+        margin-top: 400px;
+
+
+    }
+
+    .selling-img .container .item {
+        margin-bottom: 20px;
+        /* z-index: 1;  */
+        /* margin-left: 25px; */
+        align-items: center;
+    
+        text-align: center;
+        /* padding: 10px;
+        margin: 30px; */
+
+    }
+
+
+
+}
+
+
+
+/*  * end  Selling  */
+
+.meat {
+    background-image: url(image/5-1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 70vh;
+    background-attachment: fixed;
+}
+
+@media (max-width: 768px) {
+    .meat {
+        height: 850px;
+        flex-direction: column;
+        margin-top: 1000px;
+    }
+}
+
+
+
+
+/* * end  */
+
+/* * lorem */
+
+.lorem {
+    background-color: #0E1C21;
+    width: 100%;
+    height: 400px;
+    /* margin-top: 100px; */
+
+}
+
+.lorem .container .text {
+
+    color: white;
+    align-items: center;
+    text-align: center;
+    /* margin-left: 400px; */
+    padding: 30px;
+    font-family: Libre Baskerville;
+     /* display: flex; */
+
+}
+
+.lorem .container .text i {
+    background-color: #FB8F2C;
+    color: #0B1214;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+    margin-bottom: 20px;
+    text-align: center;
+   
+
+ 
+
+}
+
+.lorem .container .text h4 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    font-family: Libre Baskerville;
+}
+
+.lorem .container .text p {
+    font-size: 15px;
+    margin-bottom: 20px;
+    font-family: Libre Baskerville;
+}
+
+@media (max-width: 768px) {
+    .lorem .container {
+        flex-direction: column;
+        margin-top: 600px;
+    }
+
+    .lorem .container .text h4 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+}
+
+/* * lorem */
+
+/* * offer */
+.offer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    color: white;
+    padding: 30px;
+    margin-top: 100px;
+    
+}
+
+.offer .container .offer-img {
+    align-items: center;
+    text-align: center;
+
+
+}
+
+.offer .container .offer-img .img-1 {
+    height: 300px;
+    width: 280px;
+    margin-top: -100px;
+
+}
+
+.offer .container .offer-img .img-2 {
+    height: 400px;
+    width: 300px;
+
+}
+
+.offer .container .offer-us h5 {
+    font-size: 15px;
+    margin-bottom: 20px;
+    color: #FB8F2C;
+    margin-right: -400px;
+
+
+}
+
+.offer .container .offer-us h2 {
+    font-size: 33px;
+    margin-bottom: 20px;
+    font-family: Libre Baskerville;
+
+}
+
+.offer .container .offer-us p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    font-family: mulish;
+
+}
+
+@media (max-width: 768px) {
+    .offer .container {
+        flex-direction: column;
+    }
+
+    .offer .container .offer-img {
+        flex-direction: column;
+        width: 400px;
+        height: 750px;
+        gap: 50px;
+        margin-top: 400px;
+        margin-left: -30px;
+
+
+    }
+
+    .offer .container .offer-img .img-1 {
+        margin-bottom: 20px;
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* * end  offer */
+
+
+
+/* BBQ Experience */
+.BBQ-Experience {
+    background-image: url(image/27.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 70vh;
+    width: 100%;
+    position: relative;
+}
+
+.BBQ-Experience .container .content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: start;
+    align-items: center;
+
+}
+
+.BBQ-Experience .container .content .content-text {
+    padding: 20px;
+    margin: auto;
+
+}
+
+.BBQ-Experience .container .content .content-text h2 {
+    color: white;
+    text-align: center;
+    align-items: center;
+    font-size: 33px;
+    margin-bottom: 20px;
+    font-family: Libre Baskerville;
+    
+}
+
+.BBQ-Experience .container .content .content-text p {
+
+    color: white;
+    text-align: center;
+    align-items: center;
+    font-size: 15px;
+    margin-bottom: 20px;
+    font-family: mulish;
+
+
+}
+
+.BBQ-Experience .container .content .content-text button {
+    background-color: #FB8F2C;
+    color: black;
+    text-align: center;
+    font-size: 14px;
+    margin-top : 20px;
+    width: 150px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    margin-left: 400px;
+}
+
+.BBQ-Experience .container .content .content-text button:hover {
+    background-color: white;
+    color: black;
+    transition: .3s;
+}
+
+@media (max-width: 768px) {
+    .BBQ-Experience {
+        height: 850px;
+        flex-direction: column;
+    }
+
+    .BBQ-Experience .container .content {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.8);
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        /* margin-left: 10px; */
+
+    }
+
+    .BBQ-Experience .container .content {
+        flex-direction: column;
+        width: 400px;
+        height: 800px;
+        align-items: center;
+
+
+    }
+
+    .BBQ-Experience .container .content .content-text {
+        width: 400px;
+        text-align: center;
+        align-items: center;
+        margin-left: -10px;
+    }
+
+    .BBQ-Experience .container .content .content-text h2 {
+        font-size: 20px;
+        margin-bottom: 20px;
+        align-items: center;
+        text-align: center;
+    }
+
+
+
+
+
+}
+
+/* BBQ Experience */
+
+
+/* * footer */
+
+
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+footer .container .links ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+footer .container .links ul li {
+    margin-left: 20px;
+    list-style: none;
+}
+
+footer .container .links ul li a {
+    text-decoration: none;
+    margin-left: 10px;
+    color: white;
+    font-size: 14px;
+    font-family: mulish;
+
+}
+
+footer .container .media i {
+    color: white;
+    font-size: 18px;
+    margin-left: 20px;
+}
+
+
+footer .container .media i:hover {
+    color: #FB8F2C;
+    transition: .3s;
+    cursor: pointer;
+}
+
+footer p {
+    color: white;
+    font-size: 13px;
+    margin-left: 500px;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+    footer .container {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        margin-left: -30px;
+    }
+
+    footer .container .links ul {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 20px;
+    }
+
+    footer .container .links ul li {
+        margin-bottom: 20px;
+        z-index: 1;
+        margin-left: -30px;
+        align-items: center;
+        text-align: center;
+        padding: 10px;
+    }
+
+    footer .container .media {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    footer p {
+        /* width: 250px; */
+        text-align: center;
+        align-items: center ;
+        font-size: 14px;
+        text-align: center;
+        align-items: center;
+        /* margin-left: 80px; */
+        /* margin-bottom: -60px; */
+        
+    }
+}
+
+
+
+
+
+/* * footer */
